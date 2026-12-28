@@ -2,20 +2,21 @@
 
 **Disseny original d'Esteban del Acebo** · © 2026 · [CC BY 4.0](LICENSE)
 
-| Fons de color | Fons crema |
-|---|---|
-| ![Les 48 cartes amb fons de color](mostra.png) | ![Les 48 cartes amb fons crema](crema/mostra.png) |
+| Fons de color | Fons crema | Fons crema amb números |
+|---|---|---|
+| ![Les 48 cartes amb fons de color](mostra.png) | ![Les 48 cartes amb fons crema](crema/mostra.png) | ![Les 48 cartes amb fons crema i números](crema-numeros/mostra.png) |
 
 [Català](#català) · [Castellano](#castellano) · [English](#english)
 
 ## Català
 
-Baralla completa de 48 cartes per jugar a la botifarra (o a qualsevol joc amb baralla espanyola de 48 cartes). La manilla porta un 9, i l'as, el rei, el cavall i la sota porten les lletres A, R, C i S. N'hi ha dues versions, amb els mateixos dibuixos:
+Baralla completa de 48 cartes per jugar a la botifarra (o a qualsevol joc amb baralla espanyola de 48 cartes). La manilla porta un 9. N'hi ha tres versions, amb els mateixos personatges i símbols:
 
-- **Fons de color** (carpetes `svg/` i `png/`): les cartes que valen punts van a tot color.
-- **Fons crema** (carpetes `crema/svg/` i `crema/png/`): totes les cartes tenen el fons crema.
+- **Fons de color** (carpetes `svg/` i `png/`): les cartes que valen punts van a tot color. L'as, el rei, el cavall i la sota porten les lletres A, R, C i S.
+- **Fons crema** (carpetes `crema/svg/` i `crema/png/`): totes les cartes tenen el fons crema, amb les mateixes lletres.
+- **Fons crema amb números** (carpetes `crema-numeros/svg/` i `crema-numeros/png/`): com l'anterior, però amb 1, 12, 11 i 10 en lloc de les lletres, i els asos més grans.
 
-Els formats són els mateixos en les dues:
+Els formats són els mateixos en totes tres:
 
 - `svg/`: dibuix vectorial, de 200 × 312, amb el fons fins a la vora. Es pot ampliar sense perdre qualitat.
 - `png/`: imatges de 1000 × 1560 píxels, amb les cantonades arrodonides i transparents.
@@ -32,12 +33,13 @@ Si les has modificat, afegeix-hi: «Modificades per [el teu nom]».
 
 ## Castellano
 
-Baraja completa de 48 cartas para jugar a la botifarra (o a cualquier juego con baraja española de 48 cartas). La manilla lleva un 9, y el as, el rey, el caballo y la sota llevan las letras A, R, C y S. Hay dos versiones, con los mismos dibujos:
+Baraja completa de 48 cartas para jugar a la botifarra (o a cualquier juego con baraja española de 48 cartas). La manilla lleva un 9. Hay tres versiones, con los mismos personajes y símbolos:
 
-- **Fondo de color** (carpetas `svg/` y `png/`): las cartas que valen puntos van a todo color.
-- **Fondo crema** (carpetas `crema/svg/` y `crema/png/`): todas las cartas tienen el fondo crema.
+- **Fondo de color** (carpetas `svg/` y `png/`): las cartas que valen puntos van a todo color. El as, el rey, el caballo y la sota llevan las letras A, R, C y S.
+- **Fondo crema** (carpetas `crema/svg/` y `crema/png/`): todas las cartas tienen el fondo crema, con las mismas letras.
+- **Fondo crema con números** (carpetas `crema-numeros/svg/` y `crema-numeros/png/`): como la anterior, pero con 1, 12, 11 y 10 en lugar de las letras, y los ases más grandes.
 
-Los formatos son los mismos en las dos:
+Los formatos son los mismos en las tres:
 
 - `svg/`: dibujo vectorial, de 200 × 312, con el fondo hasta el borde. Se puede ampliar sin perder calidad.
 - `png/`: imágenes de 1000 × 1560 píxeles, con las esquinas redondeadas y transparentes.
@@ -54,12 +56,13 @@ Si las has modificado, añade: «Modificadas por [tu nombre]».
 
 ## English
 
-A complete 48-card deck for botifarra, the Catalan trick-taking game (or any game played with a 48-card Spanish deck). The manilla shows a 9, and the ace, king, knight and jack show the letters A, R, C and S. There are two versions of the same artwork:
+A complete 48-card deck for botifarra, the Catalan trick-taking game (or any game played with a 48-card Spanish deck). The manilla shows a 9. There are three versions, with the same characters and symbols:
 
-- **Colour background** (folders `svg/` and `png/`): cards worth points are in full colour.
-- **Cream background** (folders `crema/svg/` and `crema/png/`): every card has a cream background.
+- **Colour background** (folders `svg/` and `png/`): cards worth points are in full colour. The ace, king, knight and jack show the letters A, R, C and S.
+- **Cream background** (folders `crema/svg/` and `crema/png/`): every card has a cream background, with the same letters.
+- **Cream background with numbers** (folders `crema-numeros/svg/` and `crema-numeros/png/`): like the previous one, but with 1, 12, 11 and 10 instead of the letters, and larger aces.
 
-Both come in the same formats:
+All three come in the same formats:
 
 - `svg/`: vector artwork, 200 × 312, with the background running to the edge. Scales without loss.
 - `png/`: 1000 × 1560 pixel images with rounded, transparent corners.
